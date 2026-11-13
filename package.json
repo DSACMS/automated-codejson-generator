@@ -1,17 +1,17 @@
 {
-  "name": "automated-codejson-generator",
+  "name": "codejson-action",
   "description": "GitHub Action that generates and maintains code.json metadata files",
   "version": "0.0.0",
   "author": "DSACMS",
   "type": "module",
   "private": true,
-  "homepage": "https://github.com/DSACMS/automated-codejson-generator",
+  "homepage": "https://github.com/GSA-SHARE-IT/codejson-action",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DSACMS/automated-codejson-generator.git"
+    "url": "git+https://github.com/GSA-SHARE-IT/codejson-action.git"
   },
   "bugs": {
-    "url": "https://github.com/DSACMS/automated-codejson-generator/issues"
+    "url": "https://github.com/GSA-SHARE-IT/codejson-action/issues"
   },
   "keywords": [
     "actions"
