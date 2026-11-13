@@ -27,7 +27,7 @@ This project provides a GitHub Action that helps federal agencies maintain their
 
 ### Option 1: Direct Push
 
-This approach tries to push directly to the branch using a Personal Access Token, but falls back to creating a pull request if the direct push fails. When users need to edit code.json, they should create a PR which will automatically validate their changes. Refer to this [section](https://github.com/DSACMS/automated-codejson-generator?tab=readme-ov-file#setting-up-personal-access-token-pat) for a guide to create the necessary Personal Access Token.
+This approach tries to push directly to the branch using a Personal Access Token, but falls back to creating a pull request if the direct push fails. When users need to edit code.json, they should create a PR which will automatically validate their changes. Refer to this [section](https://github.com/GSA-SHARE-IT/codejson-action?tab=readme-ov-file#setting-up-personal-access-token-pat) for a guide to create the necessary Personal Access Token.
 
 #### Direct Push Mode Limitations
 
@@ -79,7 +79,7 @@ jobs:
 
       - name: Update code.json
         id: update
-        uses: DSACMS/automated-codejson-generator@v2
+        uses: GSA-SHARE-IT/codejson-action@v1.0.1
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ADMIN_TOKEN: ${{ secrets.ADMIN_PAT }} # PAT with admin/push permissions
@@ -126,7 +126,7 @@ jobs:
           fetch-depth: 0
 
       - name: Update code.json
-        uses: DSACMS/automated-codejson-generator@v2
+        uses: GSA-SHARE-IT/codejson-action@v1.0.1
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BRANCH: "main"
@@ -270,13 +270,13 @@ The code.json schema, its validation rules, and the logic that merges newly obse
 
 The `AGENCY` input picks which of core's profiles to use, for both generation and pull request validation:
 
-| | `cms` (default) | `neutral` |
-| --- | --- | --- |
-| Schema | Neutral fields plus CMS-only fields such as `fismaLevel`, `maturityModelTier` and `repositoryHost` | Neutral fields only |
-| `organization` | Centers for Medicare & Medicaid Services | Left blank to fill in |
-| Default license | CC0-1.0 | None |
-| `ENABLE_AI` drafts | `longDescription`, `tags`, `categories`, `platforms`, `softwareType`, `repositoryType` | `tags` |
-| Pull request text | Mentions the CMS Source Code Stewardship Taskforce and #cms-ospo | Agency-neutral |
+|                    | `cms` (default)                                                                                    | `neutral`             |
+| ------------------ | -------------------------------------------------------------------------------------------------- | --------------------- |
+| Schema             | Neutral fields plus CMS-only fields such as `fismaLevel`, `maturityModelTier` and `repositoryHost` | Neutral fields only   |
+| `organization`     | Centers for Medicare & Medicaid Services                                                           | Left blank to fill in |
+| Default license    | CC0-1.0                                                                                            | None                  |
+| `ENABLE_AI` drafts | `longDescription`, `tags`, `categories`, `platforms`, `softwareType`, `repositoryType`             | `tags`                |
+| Pull request text  | Mentions the CMS Source Code Stewardship Taskforce and #cms-ospo                                   | Agency-neutral        |
 
 Switching an existing repository from `cms` to `neutral` removes the CMS-only fields from its code.json on the next run.
 
@@ -301,11 +301,11 @@ npm run update-gov-dependencies
 
 That rewrites `src/gov-dependencies.data.ts` in place, so check `git diff` afterwards. Three optional environment variables:
 
-| Variable | Purpose |
-| --- | --- |
-| `GITHUB_TOKEN` | Raises the GitHub API rate limit from 60 to 5,000 requests an hour. A full run needs it. |
-| `GOV_UPDATE_CACHE` | Path to a cache file. Repos that have not been pushed to since the last run are skipped, which is the difference between a long run and a short one. |
-| `GOV_UPDATE_REPORT` | Path to write the markdown report of what was added and what was flagged. |
+| Variable            | Purpose                                                                                                                                              |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `GITHUB_TOKEN`      | Raises the GitHub API rate limit from 60 to 5,000 requests an hour. A full run needs it.                                                             |
+| `GOV_UPDATE_CACHE`  | Path to a cache file. Repos that have not been pushed to since the last run are skipped, which is the difference between a long run and a short one. |
+| `GOV_UPDATE_REPORT` | Path to write the markdown report of what was added and what was flagged.                                                                            |
 
 ```bash
 GITHUB_TOKEN=<your token> \
