@@ -1,5 +1,5 @@
 {
-  "name": "automated-codejson-generator",
+  "name": "codejson-action",
   "version": "2.0.0",
   "description": "Tooling that allows for code.json creation through automation",
   "longDescription": "A GitHub Action that generates and maintains code.json metadata files for federal open source repositories. It reads repository data such as languages, labor hours, dependencies and dates, merges it into the existing file, can draft missing fields from the README with a local AI model, and validates code.json on pull requests.",
@@ -15,8 +15,7 @@
     "exemptionText": ""
   },
   "organization": "Centers for Medicare & Medicaid Services",
-  "repositoryURL": "https://github.com/DSACMS/automated-codejson-generator",
-  "repositoryHost": "github.com/DSACMS",
+  "repositoryURL": "https://github.com/GSA-SHARE-IT/codejson-action",
   "repositoryVisibility": "public",
   "homepageURL": "",
   "downloadURL": "",
@@ -34,7 +33,7 @@
   "languages": ["TypeScript", "JavaScript"],
   "maintenance": "internal",
   "contractNumber": [],
-  "SBOM": "https://github.com/DSACMS/automated-codejson-generator/network/dependencies",
+  "SBOM": "https://github.com/GSA-SHARE-IT/codejson-action/network/dependencies",
   "relatedCode": [],
   "reusedCode": [
     {
@@ -53,7 +52,7 @@
     "email": "opensource@cms.hhs.gov",
     "name": "CMS Open Source Team"
   },
-  "feedbackMechanism": "https://github.com/DSACMS/automated-codejson-generator/issues",
+  "feedbackMechanism": "https://github.com/GSA-SHARE-IT/codejson-action/issues",
   "AIUseCaseID": "0",
   "localisation": false,
   "repositoryType": "tools",

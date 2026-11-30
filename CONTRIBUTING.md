@@ -25,8 +25,8 @@ To work on this project, you'll need:
 
 ```bash
 # Clone the repository
-git clone https://github.com/DSACMS/automated-codejson-generator.git
-cd automated-codejson-generator
+git clone https://github.com/GSA-SHARE-IT/codejson-action.git
+cd codejson-action
 
 # Install dependencies
 npm install

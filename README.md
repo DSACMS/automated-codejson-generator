@@ -1,4 +1,4 @@
-# automated-codejson-generator
+# codejson-action
 
 A GitHub Action that automatically generates and maintains code.json files for federal open source repositories, ensuring schema consistency and automating metadata calculations.
 
@@ -166,9 +166,9 @@ ENABLE_AI:
   default: "false"
 
 AGENCY:
-  description: "Which code.json schema to generate and validate against: 'cms' or 'neutral'."
+  description: "Which code.json schema to generate and validate against: 'neutral' or 'cms'."
   required: false
-  default: "cms"
+  default: "neutral"
 ```
 
 ### Outputs
@@ -256,7 +256,7 @@ These fields are set the first time, or whenever your code.json leaves them empt
 
 **permissions.usageType**: `openSource` for a public repository. Left empty for a private one.
 
-**maturityModelTier**: Derived from the community files present: `SECURITY`, `CONTRIBUTING`, `CODE_OF_CONDUCT` and `GOVERNANCE`.
+**maturityModelTier** (`cms` profile only): Derived from the community files present: `SECURITY`, `CONTRIBUTING`, `CODE_OF_CONDUCT` and `GOVERNANCE`.
 
 **repositoryHost** (`cms` profile only): Where your repository is hosted, such as `github.com/CMSgov`.
 
@@ -270,15 +270,13 @@ The code.json schema, its validation rules, and the logic that merges newly obse
 
 The `AGENCY` input picks which of core's profiles to use, for both generation and pull request validation:
 
-|                    | `cms` (default)                                                                                    | `neutral`             |
+|                    | `neutral` (default)`cms`                                                                           |                       |
 | ------------------ | -------------------------------------------------------------------------------------------------- | --------------------- |
 | Schema             | Neutral fields plus CMS-only fields such as `fismaLevel`, `maturityModelTier` and `repositoryHost` | Neutral fields only   |
 | `organization`     | Centers for Medicare & Medicaid Services                                                           | Left blank to fill in |
 | Default license    | CC0-1.0                                                                                            | None                  |
 | `ENABLE_AI` drafts | `longDescription`, `tags`, `categories`, `platforms`, `softwareType`, `repositoryType`             | `tags`                |
 | Pull request text  | Mentions the CMS Source Code Stewardship Taskforce and #cms-ospo                                   | Agency-neutral        |
-
-Switching an existing repository from `cms` to `neutral` removes the CMS-only fields from its code.json on the next run.
 
 The schema is version-pinned by the `codejson-core` release, so schema updates reach this action as a dependency bump rather than a code change. Dependabot opens those automatically.
 

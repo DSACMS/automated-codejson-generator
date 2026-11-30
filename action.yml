@@ -1,4 +1,4 @@
-name: automated-codejson-generator
+name: codejson-action
 description: "Automatically generates and updates code.json metadata files for CMS repositories"
 author: DSACMS
 
