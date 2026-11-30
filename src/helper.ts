@@ -591,15 +591,15 @@ function bodyOfPR(agency: AgencyName): string {
 
   Hello, and thank you for your contributions to the Federal Open Source Community. 🙏
 
-  This pull request adding [code.json repository metadata](https://github.com/DSACMS/gov-codejson/blob/main/docs/metadata.md) is being sent${sender} in compliance with [The Federal Source Code Inventory Policy](https://code.gov/agency-compliance/compliance/inventory-code), [M-16-21](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2016/m_16_21.pdf), and in preparation for the [SHARE IT Act of 2024](https://www.congress.gov/bill/118th-congress/house-bill/9566). If you have questions, please file an issue [here](https://github.com/DSACMS/automated-codejson-generator/issues)${slack}.
+  This pull request adding [code.json repository metadata](https://gsa-share-it.github.io/site/schema/ is being sent${sender} in compliance with [The Federal Source Code Inventory Policy](https://code.gov/agency-compliance/compliance/inventory-code), [M-16-21](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2016/m_16_21.pdf), and in preparation for the [SHARE IT Act of 2024](https://www.congress.gov/bill/118th-congress/house-bill/9566). If you have questions, please file an issue [here](https://github.com/GSA-SHARE-IT/codejson-action/issues)${slack}.
 
   ## Next Steps
   ### Add Missing Information to code.json
   - We have automatically calculated some fields but many require manual input
   - Please enter the missing fields by directly editing code.json in Files Changed tab on your pull-request
-  - We also have a [form](https://dsacms.github.io/codejson-generator/) where you can create your code.json via a website, and then download directly to your local machine, and then you can copy and paste into here.
+  - We also have a [form](https://gsa-share-it.github.io/codejson-form/) where you can create your code.json via a website, and then download directly to your local machine, and then you can copy and paste into here.
 
-  If you would like additional information about the code.json metadata requirements, please visit the repository [here](https://github.com/DSACMS/gov-codejson).
+  If you would like additional information about the code.json metadata requirements, please visit the repository [here](https://github.com/GSA-SHARE-IT/codejson-schemas).
   `;
 }
 
@@ -625,14 +625,14 @@ function bodyOfArchivalPR(agency: AgencyName): string {
   
   As part of preparing the repository for archival, this pull request marks the repository for archival and ensures code.json repository metadata is up-to-date.
 
-  If you have questions, please file an issue [here](https://github.com/DSACMS/automated-codejson-generator/issues)${slack}.
+  If you have questions, please file an issue [here](https://github.com/GSA-SHARE-IT/codejson-action/issues)${slack}.
 
   ## Next Steps
   ### Verify project metadata in code.json
   - Review all fields to ensure metadata is correct and accurate
   - We have automatically updated some fields but some require manual input. Please update fields by directly editing code.json in Files Changed tab on your pull-request
-  - We also have a [form](https://dsacms.github.io/codejson-generator/) where you can create your code.json via a website, and then download directly to your local machine, and then you can copy and paste into here.
+  - We also have a [form](https://gsa-share-it.github.io/codejson-form/) where you can create your code.json via a website, and then download directly to your local machine, and then you can copy and paste into here.
 
-  If you would like additional information about the code.json metadata requirements, please visit the repository [here](https://github.com/DSACMS/gov-codejson).
+  If you would like additional information about the code.json metadata requirements, please visit the repository [here](https://github.com/GSA-SHARE-IT/codejson-schemas).
   `;
 }

@@ -30,7 +30,7 @@
   "languages": ["TypeScript"],
   "maintenance": "internal",
   "contractNumber": ["CONTRACT-001"],
-  "SBOM": "https://github.com/DSACMS/automated-codejson-generator/network/dependencies",
+  "SBOM": "https://github.com/GSA-SHARE-IT/codejson-action/network/dependencies",
   "date": {
     "created": "2024-01-01T00:00:00Z",
     "lastModified": "2024-06-15T00:00:00Z",

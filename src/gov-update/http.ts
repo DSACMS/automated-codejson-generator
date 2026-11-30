@@ -7,7 +7,7 @@
 export type FetchFn = typeof fetch;
 
 export const USER_AGENT =
-  "DSACMS/automated-codejson-generator gov-dependencies updater";
+  "GSA-SHARE-IT/codejson-action gov-dependencies updater";
 
 /**
  * The outcome of a request.
