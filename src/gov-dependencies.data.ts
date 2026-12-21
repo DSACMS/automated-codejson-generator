@@ -289,6 +289,11 @@ const CFPB_CFPB_ATOMIC_COMPONENT: ReusedCodeEntry = {
   URL: "https://www.npmjs.com/package/@cfpb/cfpb-atomic-component",
 };
 
+const CFPB_CFPB_BRITECHARTS: ReusedCodeEntry = {
+  name: "cfpb-britecharts (Consumer Financial Protection Bureau)",
+  URL: "https://github.com/cfpb/cfpb-britecharts",
+};
+
 const CFPB_CFPB_BUTTONS: ReusedCodeEntry = {
   name: "cfpb-buttons (Consumer Financial Protection Bureau)",
   URL: "https://www.npmjs.com/package/@cfpb/cfpb-buttons",
@@ -472,6 +477,11 @@ const CKANEXT_METRICS_DASHBOARD: ReusedCodeEntry = {
 const CKANEXT_USMETADATA: ReusedCodeEntry = {
   name: "ckanext-usmetadata (U.S. General Services Administration)",
   URL: "https://github.com/GSA/ckanext-usmetadata",
+};
+
+const CLASPENV_CLI: ReusedCodeEntry = {
+  name: "claspenv-cli (U.S. General Services Administration)",
+  URL: "https://github.com/gsa/claspenv",
 };
 
 const CMOMY: ReusedCodeEntry = {
@@ -2154,6 +2164,11 @@ const DESIGN_SYSTEM_REACT: ReusedCodeEntry = {
   URL: "https://github.com/cfpb/design-system-react",
 };
 
+const DETECTION_LIMITS: ReusedCodeEntry = {
+  name: "detection-limits (National Institute of Standards and Technology)",
+  URL: "https://github.com/usnistgov/detection_limits",
+};
+
 const DICAUGMENT: ReusedCodeEntry = {
   name: "DICaugment (DIDSR (Aldo Badano, Director))",
   URL: "https://github.com/didsr/dicaugment",
@@ -2234,6 +2249,11 @@ const ENTERPRISE_CMCS_SERVERLESS_WAF_PLUGIN: ReusedCodeEntry = {
   URL: "https://github.com/cmsgov/serverless-cms-waf",
 };
 
+const EPMT: ReusedCodeEntry = {
+  name: "epmt (NOAA - Geophysical Fluid Dynamics Laboratory)",
+  URL: "https://github.com/noaa-gfdl/epmt",
+};
+
 const ERDC_ITL_SIMPLE_LOGGER: ReusedCodeEntry = {
   name: "simple-logger (ERDC ITL)",
   URL: "https://github.com/erdc-itl/node-logger",
@@ -2244,6 +2264,11 @@ const ERDDAPY: ReusedCodeEntry = {
   URL: "https://github.com/ioos/erddapy",
 };
 
+const EVIE: ReusedCodeEntry = {
+  name: "evie (National Institute of Standards and Technology)",
+  URL: "https://github.com/usnistgov/evie",
+};
+
 const FAA_AVIATION_DATA_PORTAL_TFRS: ReusedCodeEntry = {
   name: "tfrs (Federal Aviation Administration Weather Camera Program)",
   URL: "https://github.com/faa-aviation-data-portal/tfrs",
@@ -2252,6 +2277,11 @@ const FAA_AVIATION_DATA_PORTAL_TFRS: ReusedCodeEntry = {
 const FAST_SHARED_CLIENT: ReusedCodeEntry = {
   name: "fast-shared-client (Centers for Medicare & Medicaid Services)",
   URL: "https://www.npmjs.com/package/fast-shared-client",
+};
+
+const FEASST: ReusedCodeEntry = {
+  name: "feasst (National Institute of Standards and Technology)",
+  URL: "https://github.com/usnistgov/feasst",
 };
 
 const FIPY: ReusedCodeEntry = {
@@ -2294,6 +2324,11 @@ const GSA_SAM_ICONS: ReusedCodeEntry = {
   URL: "https://github.com/gsa/sds-icons",
 };
 
+const GSA_SAM_SAM_STYLES: ReusedCodeEntry = {
+  name: "sam-styles (U.S. General Services Administration)",
+  URL: "https://github.com/gsa/sam-styles",
+};
+
 const GSA_SAM_SAM_UI_ELEMENTS: ReusedCodeEntry = {
   name: "sam-ui-elements (U.S. General Services Administration)",
   URL: "https://github.com/gsa/sam-ui-elements",
@@ -2322,6 +2357,11 @@ const GVAL: ReusedCodeEntry = {
 const HARMONIZE_WQ: ReusedCodeEntry = {
   name: "harmonize_wq (U.S. Environmental Protection Agency)",
   URL: "https://github.com/usepa/harmonize-wq",
+};
+
+const HARMONY_CASPER: ReusedCodeEntry = {
+  name: "harmony-casper (NASA)",
+  URL: "https://github.com/nasa/harmony-casper",
 };
 
 const HAZDEV_ACCORDION: ReusedCodeEntry = {
@@ -2404,6 +2444,11 @@ const ITSXPRESS: ReusedCodeEntry = {
   URL: "https://github.com/usda-ars-gbru/itsxpress",
 };
 
+const KAMODO_CORE_OFFICIAL: ReusedCodeEntry = {
+  name: "kamodo-core-official (NASA)",
+  URL: "https://github.com/nasa/kamodo-core",
+};
+
 const KYOS: ReusedCodeEntry = {
   name: "kyos (FDA Center for Food Safety and Applied Nutrition)",
   URL: "https://github.com/cfsan-biostatistics/kyos",
@@ -2412,6 +2457,11 @@ const KYOS: ReusedCodeEntry = {
 const LIBPQ_DEV: ReusedCodeEntry = {
   name: "libpq-dev (NCBI (NLM / NIH))",
   URL: "https://github.com/ncbi/python-libpq-dev",
+};
+
+const LINESINK_MAKER: ReusedCodeEntry = {
+  name: "linesink-maker (U.S. Geological Survey)",
+  URL: "https://github.com/doi-usgs/linesink-maker",
 };
 
 const MICROSECRETS_PKG: ReusedCodeEntry = {
@@ -2517,6 +2567,31 @@ const NASA_JPL_AERIE_SEQUENCE_LANGUAGES: ReusedCodeEntry = {
 const NASA_JPL_AERIE_TIME_UTILS: ReusedCodeEntry = {
   name: "aerie-time-utils (NASA AMMOS)",
   URL: "https://github.com/nasa-ammos/aerie-time-utils",
+};
+
+const NASA_JPL_PLANDEV_ACTIONS: ReusedCodeEntry = {
+  name: "plandev-actions (NASA AMMOS)",
+  URL: "https://github.com/nasa-ammos/plandev-actions",
+};
+
+const NASA_JPL_PLANDEV_AMPCS: ReusedCodeEntry = {
+  name: "plandev-ampcs (NASA AMMOS)",
+  URL: "https://github.com/nasa-ammos/plandev-ampcs",
+};
+
+const NASA_JPL_PLANDEV_SEQUENCE_LANGUAGES: ReusedCodeEntry = {
+  name: "plandev-sequence-languages (NASA AMMOS)",
+  URL: "https://github.com/nasa-ammos/plandev-sequence-languages",
+};
+
+const NASA_JPL_PLANDEV_TIME_UTILS: ReusedCodeEntry = {
+  name: "plandev-time-utils (NASA AMMOS)",
+  URL: "https://github.com/nasa-ammos/plandev-time-utils",
+};
+
+const NASA_JPL_PLANDEV_TS_USER_CODE_RUNNER: ReusedCodeEntry = {
+  name: "plandev-ts-user-code-runner (NASA AMMOS)",
+  URL: "https://github.com/nasa-ammos/plandev-ts-user-code-runner",
 };
 
 const NASAPDS_ESSENCE: ReusedCodeEntry = {
@@ -2769,6 +2844,11 @@ const PKG_18F_US_FEDERAL_HOLIDAYS: ReusedCodeEntry = {
   URL: "https://github.com/18f/us-federal-holidays",
 };
 
+const PLANDEV_CLI: ReusedCodeEntry = {
+  name: "plandev-cli (NASA AMMOS)",
+  URL: "https://github.com/nasa-ammos/plandev-cli",
+};
+
 const PY_GD: ReusedCodeEntry = {
   name: "py-gd (NOAA Office of Response and Restoration)",
   URL: "https://github.com/noaa-orr-erd/py_gd",
@@ -2924,6 +3004,11 @@ const USDS_GOV_QUESTIONABLE: ReusedCodeEntry = {
   URL: "https://github.com/usds/questionable",
 };
 
+const USGS_ASTROGEOLOGY_SPICEQL: ReusedCodeEntry = {
+  name: "spiceql (U.S. Geological Survey)",
+  URL: "https://github.com/doi-usgs/spiceql",
+};
+
 const USGS_ASTROGEOLOGY_USGSCSM: ReusedCodeEntry = {
   name: "usgscsm (USGS Astrogeology)",
   URL: "https://github.com/usgs-astrogeology/usgscsm",
@@ -3031,6 +3116,7 @@ export const GOV_DEPENDENCIES: Record<string, ReusedCodeEntry> = {
   "cfpb-chart-builder": CFPB_CHART_BUILDER,
   "cfpb-front-end": CFPB_FRONT_END,
   citysdk: CITYSDK,
+  "claspenv-cli": CLASPENV_CLI,
   "cms-common": CMS_COMMON,
   "cms-mrf-validator": PRICE_TRANSPARENCY_GUIDE_VALIDATOR,
   "code-clerk": CODE_CLERK,
@@ -3342,6 +3428,14 @@ export const GOV_DEPENDENCIES: Record<string, ReusedCodeEntry> = {
   "@uswds/tokens": USWDS_TOKENS,
   "@uswds/uswds": USWDS,
   "@uswds/web-components": USWDS_WEB_COMPONENTS,
+  "@cfpb/cfpb-britecharts": CFPB_CFPB_BRITECHARTS,
+  "@gsa-sam/sam-styles": GSA_SAM_SAM_STYLES,
+  "@nasa-jpl/plandev-actions": NASA_JPL_PLANDEV_ACTIONS,
+  "@nasa-jpl/plandev-ampcs": NASA_JPL_PLANDEV_AMPCS,
+  "@nasa-jpl/plandev-sequence-languages": NASA_JPL_PLANDEV_SEQUENCE_LANGUAGES,
+  "@nasa-jpl/plandev-time-utils": NASA_JPL_PLANDEV_TIME_UTILS,
+  "@nasa-jpl/plandev-ts-user-code-runner": NASA_JPL_PLANDEV_TS_USER_CODE_RUNNER,
+  "@usgs-astrogeology/spiceql": USGS_ASTROGEOLOGY_SPICEQL,
 };
 
 // PyPI packages, keyed by normalized (lowercased, -/_/. collapsed) name
@@ -3453,6 +3547,7 @@ export const GOV_DEPENDENCIES_PYPI: Record<string, ReusedCodeEntry> = {
   "cumulus-message-adapter": CUMULUS_MESSAGE_ADAPTER,
   datamodeldict: DATAMODELDICT,
   dataretrieval: DATARETRIEVAL_PYTHON,
+  "detection-limits": DETECTION_LIMITS,
   dicaugment: DICAUGMENT,
   "dioptra-platform": DIOPTRA,
   "django-cache-tools": DJANGO_CACHE_TOOLS,
@@ -3469,10 +3564,13 @@ export const GOV_DEPENDENCIES_PYPI: Record<string, ReusedCodeEntry> = {
   "egi-pynetstation": EGI_PYNETSTATION,
   eispac: EISPAC,
   elinkapi: ELINKAPI,
+  epmt: EPMT,
   erddapy: ERDDAPY,
   etspy: ETSPY,
+  evie: EVIE,
   exoscene: EXOSCENE,
   fastatools: FASTATOOLS,
+  feasst: FEASST,
   fipy: FIPY,
   fluxpart: FLUXPART,
   "fprime-fpp": FPP,
@@ -3491,6 +3589,7 @@ export const GOV_DEPENDENCIES_PYPI: Record<string, ReusedCodeEntry> = {
   gtax: GTAX_PKG,
   gval: GVAL,
   "harmonize-wq": HARMONIZE_WQ,
+  "harmony-casper": HARMONY_CASPER,
   "harmony-py": HARMONY_PY,
   "harmony-service-lib": HARMONY_SERVICE_LIB_PY,
   hitips: HITIPS,
@@ -3514,6 +3613,7 @@ export const GOV_DEPENDENCIES_PYPI: Record<string, ReusedCodeEntry> = {
   jobrunner: JOBRUNNER,
   judi: JUDI,
   "kamodo-ccmc": KAMODO,
+  "kamodo-core-official": KAMODO_CORE_OFFICIAL,
   kyos: KYOS,
   labbench: LABBENCH,
   "lasso-issues": LASSO_ISSUES,
@@ -3521,6 +3621,7 @@ export const GOV_DEPENDENCIES_PYPI: Record<string, ReusedCodeEntry> = {
   "lasso-reports": LASSO_REPORTS,
   "lasso-requirements": LASSO_REQUIREMENTS,
   "libpq-dev": LIBPQ_DEV,
+  "linesink-maker": LINESINK_MAKER,
   materialite: MATERIALITE,
   "mcp-data-check": MCP_DATA_CHECK,
   mcvqoe: MCVQOE,
@@ -3560,6 +3661,7 @@ export const GOV_DEPENDENCIES_PYPI: Record<string, ReusedCodeEntry> = {
   "pds-ldd-manager": LDD_MANAGER,
   "pds-registry": REGISTRY,
   "petulant-bear": PETULANT_BEAR,
+  "plandev-cli": PLANDEV_CLI,
   podaacpy: PODAACPY_2,
   porerefiner: POREREFINER,
   potentials: POTENTIALS,
